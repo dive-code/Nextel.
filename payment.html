@@ -113,9 +113,9 @@ button:focus-visible,a:focus-visible{outline:3px solid rgba(255,200,87,.7);outli
       <div class="section-heading"><h3>Payment Information</h3><span>TRANSFER DETAILS</span></div>
       <div class="acc">
         <div class="acc-heading"><div class="acc-icon">▤</div><div><h3>Bank Account Details</h3><p>Use the details below to make your payment.</p></div></div>
-        <div class="acc-row"><span>Bank / Wallet</span><div class="acc-value">— Put your bank here —</div></div>
-        <div class="acc-row"><span>Account Name</span><div class="acc-value">— Put your name here —</div></div>
-        <div class="acc-row"><span>Account Number</span><div class="acc-value"><b id="accNumber">— Put number here —</b><button class="copy" type="button" onclick="copyAcc()">Copy</button></div></div>
+        <div class="acc-row"><span>Bank / Wallet</span><div class="acc-value">Moniepoint</div></div>
+        <div class="acc-row"><span>Account Name</span><div class="acc-value">Aniekan Joseph</div></div>
+        <div class="acc-row"><span>Account Number</span><div class="acc-value"><b id="accNumber">6451652949</b><button class="copy" type="button" onclick="copyAcc()">Copy</button></div></div>
         <div class="acc-row"><span>Amount To Pay</span><div class="amount-value" id="payAmount">₦9,500</div></div>
       </div>
       <button class="btn btn-telegram" type="button" onclick="goToTelegram()"><span>I Have Made Payment → Send Proof on Telegram</span></button>
@@ -177,7 +177,7 @@ function goToTelegram(){
   ];
   const message=encodeURIComponent(lines.join('\n'));
   // DIRECT DM TO ADMIN — NOT CHANNEL
-  const telegramUrl='https://t.me/Divemedia1?text='+message;
+  const telegramUrl='https://t.me/anntalksmoney?text='+message;
   window.open(telegramUrl,'_blank','noopener,noreferrer');
 }
 </script>
